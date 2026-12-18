@@ -1,0 +1,19 @@
+public class Main {
+    public static String shiftRight(String str, int n) {
+        if (str == null || str.isEmpty()) {
+            return str;
+        }
+          int len = str.length();
+      
+        n = n % len; 
+        
+      
+        return str.substring(len - n) + str.substring(0, len - n);
+    }
+
+    public static void main(String[] args) {
+        String text = "abcdef";
+        System.out.println(shiftRight(text, 1));
+        System.out.println(shiftRight(text, 2)); 
+    }
+}

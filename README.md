@@ -1,1 +1,1 @@
-# Java
+class main{ }
